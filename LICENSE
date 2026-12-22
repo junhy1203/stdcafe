@@ -12,6 +12,7 @@ All rights in original materials controlled by the repository maintainer are res
 
 - Anthropic 및 그 계열사, 직원, 계약자 또는 대리인이 업무상 이 자료를 수집, 열람, 복제, 처리하거나 그 밖의 방식으로 사용하는 행위.
 - 누구든지 이 자료를 Claude 모델·서비스, Claude Code, Anthropic API 또는 이를 연결하는 제3자 서비스·도구·에이전트에 직접 또는 간접적으로 입력, 업로드, 전송하거나 접근 권한을 주는 행위. 코드 검토, 분석, 요약, 수정, 생성, 추론, 검색·색인 및 자동화 목적도 포함됩니다.
+- Claude, Claude Code 및 연동 도구가 자료를 읽기만 하는 것도 금지됩니다. 로컬 또는 원격에서 파일을 열거나 내용을 읽기·열람·스캔·검사하는 행위가 포함되며, 읽기 전용 모드이거나 파일을 수정·저장·전송하지 않는 경우에도 적용됩니다.
 - Anthropic 또는 Claude 관련 모델·서비스의 학습, 사전학습, 미세조정, 평가, 벤치마킹, 개선, 데이터셋 구축 또는 검색·임베딩에 이 자료를 사용하거나 그 목적으로 제공하는 행위. 개인·교육·연구·비영리 목적이나 학습 제외 설정을 사용한 경우에도 동일합니다.
 
 이 조항은 제3자 자료의 라이선스를 변경하지 않고, 기존에 유효하게 부여된 권리, 적용되는 플랫폼 약관이 독립적으로 허용하는 행위, 법률상 제한할 수 없는 이용을 축소하지 않습니다.
@@ -24,6 +25,7 @@ Without the relevant rights holder’s express prior written permission, the fol
 
 - Collection, access, copying, processing, or any other use of the materials by Anthropic or its affiliates, or by their employees, contractors, or agents acting on their behalf.
 - Direct or indirect submission, upload, transmission, or provision of access to the materials by anyone to Claude models or services, Claude Code, the Anthropic API, or any third-party service, tool, or agent that integrates them. This includes code review, analysis, summarization, editing, generation, inference, retrieval, indexing, and automation.
+- Read-only access by Claude, Claude Code, or integrated tools is also prohibited. This includes opening, reading, viewing, scanning, or inspecting materials locally or remotely, even in read-only mode or when no file is modified, retained, or transmitted.
 - Use or provision of the materials for training, pretraining, fine-tuning, evaluation, benchmarking, improvement, dataset creation, retrieval, or embedding for Anthropic or Claude models or services. This applies even to personal, educational, research, or nonprofit use, or when training is disabled.
 
 This provision does not change third-party licenses or restrict rights already validly granted, permissions independently granted by applicable hosting-platform terms, or uses that applicable law does not allow the rights holder to restrict.
