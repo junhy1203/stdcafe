@@ -1,0 +1,29 @@
+저작권 및 이용 조건 | Copyright and Use Terms
+
+저장소 관리자가 권리를 보유한 원본 자료에 대해, 별도로 명시적으로 부여된 권한을 제외한 모든 권리를 보유합니다. 이 파일은 새로운 일반 이용 허락을 부여하지 않습니다.
+
+All rights in original materials controlled by the repository maintainer are reserved except where expressly granted separately. This file does not grant a general license to use the materials.
+
+# Anthropic / Claude 사용 금지 | Anthropic / Claude Use Restriction
+
+이 조항은 저장소의 소스 코드, 문서, 디자인, 데이터, 배포 파일 및 그 일부·변형본 중 저장소 관리자가 이용 조건을 정할 권한이 있는 자료에만 적용됩니다.
+
+관련 권리자의 사전 명시적 서면 허락 없이는 다음 사용을 금지합니다.
+
+- Anthropic 및 그 계열사, 직원, 계약자 또는 대리인이 업무상 이 자료를 수집, 열람, 복제, 처리하거나 그 밖의 방식으로 사용하는 행위.
+- 누구든지 이 자료를 Claude 모델·서비스, Claude Code, Anthropic API 또는 이를 연결하는 제3자 서비스·도구·에이전트에 직접 또는 간접적으로 입력, 업로드, 전송하거나 접근 권한을 주는 행위. 코드 검토, 분석, 요약, 수정, 생성, 추론, 검색·색인 및 자동화 목적도 포함됩니다.
+- Anthropic 또는 Claude 관련 모델·서비스의 학습, 사전학습, 미세조정, 평가, 벤치마킹, 개선, 데이터셋 구축 또는 검색·임베딩에 이 자료를 사용하거나 그 목적으로 제공하는 행위. 개인·교육·연구·비영리 목적이나 학습 제외 설정을 사용한 경우에도 동일합니다.
+
+이 조항은 제3자 자료의 라이선스를 변경하지 않고, 기존에 유효하게 부여된 권리, 적용되는 플랫폼 약관이 독립적으로 허용하는 행위, 법률상 제한할 수 없는 이용을 축소하지 않습니다.
+
+## English
+
+This provision applies only to repository materials, including code, documentation, designs, data, distributable files, and excerpts or adaptations, that the repository maintainer has authority to license.
+
+Without the relevant rights holder’s express prior written permission, the following uses are prohibited:
+
+- Collection, access, copying, processing, or any other use of the materials by Anthropic or its affiliates, or by their employees, contractors, or agents acting on their behalf.
+- Direct or indirect submission, upload, transmission, or provision of access to the materials by anyone to Claude models or services, Claude Code, the Anthropic API, or any third-party service, tool, or agent that integrates them. This includes code review, analysis, summarization, editing, generation, inference, retrieval, indexing, and automation.
+- Use or provision of the materials for training, pretraining, fine-tuning, evaluation, benchmarking, improvement, dataset creation, retrieval, or embedding for Anthropic or Claude models or services. This applies even to personal, educational, research, or nonprofit use, or when training is disabled.
+
+This provision does not change third-party licenses or restrict rights already validly granted, permissions independently granted by applicable hosting-platform terms, or uses that applicable law does not allow the rights holder to restrict.
